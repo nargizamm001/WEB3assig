@@ -15,6 +15,7 @@ form.addEventListener("submit", async (e) => {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(post)
     });
+
     if (!res.ok) {
       const err = await res.json();
       alert(err.error);
@@ -58,5 +59,4 @@ async function editPost(id) {
   loadBlogs();
 }
 
-// initial load
 loadBlogs();

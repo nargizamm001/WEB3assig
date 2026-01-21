@@ -1,23 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Blog CRUD</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog CRUD</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>Blog CRUD</h1>
+  <h1>Blog CRUD Platform</h1>
 
-<form id="blogForm">
-  <input type="text" id="title" placeholder="Title" required /><br/>
-  <textarea id="body" placeholder="Body (min 10 chars)" required></textarea><br/>
-  <input type="text" id="author" placeholder="Author" /><br/>
-  <button type="submit">Create Post</button>
-</form>
+  <form id="blogForm">
+    <input type="text" id="title" placeholder="Title" required />
+    <textarea id="body" placeholder="Body (min 10 chars)" required></textarea>
+    <input type="text" id="author" placeholder="Author" />
+    <button type="submit">Create Post</button>
+  </form>
 
-<h2>Posts</h2>
-<ul id="blogsList"></ul>
+  <h2>Posts</h2>
+  <ul id="blogsList"></ul>
 
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
